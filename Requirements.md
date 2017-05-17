@@ -12,19 +12,19 @@
    * Get event click on a marker
 
 **Need Info**
-* Get and parse data get from web services **(Huy) 1.5 days**
-* Update data in "realtime" (ex: polling every 20s) **(Huy) 1 day**
-# Parking detail **(Hanh) 1,5 days**
+* Get and parse data get from web services **(Huy) 0.5 days**
+* Update data in "realtime" (ex: polling every 20s) **(Huy) 1.5 day**
+# Parking detail 
 * Parking address
 * Remaining/total slots
 * Distance from current location to parking
-## Todos
+## Todos **(Hanh) 1,5 days**
 * Get the address form location (latitude, longitude)
 * Calculate distance between two locations
-# Login user's information **(Huy) 1 day**
+# Login user's information 
 * Save in local database: Phone number
 * Help to restore previous map state
-## Todos
+## Todos **(Huy) 1 day**
 * Get Phone number
 
 **Need Info**
