@@ -21,7 +21,7 @@
 ## Todos
 * Get the address form location (latitude, longitude)
 * Calculate distance between two locations
-# Login user's information **(Huy) 0.5 day**
+# Login user's information **(Huy) 1 day**
 * Save in local database: Phone number
 * Help to restore previous map state
 ## Todos
