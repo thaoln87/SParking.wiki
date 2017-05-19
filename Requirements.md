@@ -3,7 +3,7 @@
 * Parking markers contain Remaining slots in a location (ex: within radius of 3km)
 * Click on a parking marker -> Show parking details
 ## Todos
-* Learn Google Map API **(Hanh) 2 days**
+* Learn Google Map API **(Hanh, 2 days)**
    * Get current location
    * Zoom in a location (in a country, in a city, in a district)
    * Customize a marker 
@@ -12,8 +12,9 @@
    * Get event click on a marker
 
 **Need Info**
-* Get and parse data get from web services **(Huy) 0.5 days**
-* Update data in "realtime" (ex: polling every 20s) **(Huy) 1.5 day**
+* Get and parse data get from web services **(Huy, 0.5 days)**
+* Unit test for services **(Huy, 0.5 day)**
+* Update data in "realtime" (ex: polling every 20s) **(Huy, 1.5 day)**
 # Parking detail 
 * Parking address
 * Remaining/total slots
