@@ -18,17 +18,18 @@
 * Parking address
 * Remaining/total slots
 * Distance from current location to parking
-## Todos (Hanh)
-* Get the address form location (latitude, longitude) (0.5 day)
-* Calculate distance between two locations (1 day)
-# Login user's information (Huy) 
+## Todos **(Hanh)**
+* Get the address form location (latitude, longitude) **(0.5 day)**
+* Calculate distance between two locations **(1 day)**
+# Login user's information **(Huy)**
 * Save in local database: Phone number
 * Help to restore previous map state
 ## Todos
-* Get Owner phone number (1 day)
+* Get Owner phone number **(1 day)**
 
 **Need Info**
 * Read/Write data to device database
 # Design
-* Parking detail UI (Hanh, 1 day)
-* Navigation menu (Thao, 1 day)
+* Research Android material **(Thao, 0.5 day)**
+* Parking detail UI **(Hanh, 1 day)**
+* Navigation menu **(Thao, 1 day)**
