@@ -19,6 +19,9 @@
 * Parking address
 * Remaining/total slots
 * Distance from current location to parking
+
+![Parking detail](https://github.com/thaoln87/SParking/blob/master/Parking%20detail.png)
+
 ## Todos **(Hanh)**
 * Get the address form location (latitude, longitude) **(0.5 day)**
 * Calculate distance between two locations **(1 day)**
