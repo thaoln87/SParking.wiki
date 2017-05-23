@@ -21,6 +21,8 @@
 * Distance from current location to parking
 
 ![Parking detail](https://github.com/thaoln87/SParking/blob/master/Parking%20detail.png)
+> NOTE:
+> When user clicks on a marker, application navigate to parking detail screen, the map in this screen shows marker on this parking location only and disable dragging/zoom in/zom out on the map
 
 ## Todos **(Hanh)**
 * Get the address form location (latitude, longitude) **(0.5 day)**
