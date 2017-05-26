@@ -12,6 +12,7 @@ If user was not logged, it move to login screen
 # Google map screen
 * After login, go to Google map screen
 * If user logged before, go to Google map screen directly
+
 ![Google map](https://github.com/thaoln87/SParking/blob/develop/images/main_map.png)
 
 # Parking details
