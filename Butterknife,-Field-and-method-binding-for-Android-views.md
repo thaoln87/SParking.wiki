@@ -1,7 +1,7 @@
 # Overview
 Butterknife is a light weight library to inject views into Android components. It uses annotation processing.
-## ACTIVITY BINDING
-- Use @BindView to find a view ID and ButterKnife.bind(this) to inject into Activity
+## Activity Binding
+- Use **_@BindView_** to find a view ID and **_ButterKnife.bind(this)_** to inject into Activity
 ```java
 class ExampleActivity extends Activity {
       @BindView(R.id.title) TextView title;
@@ -14,10 +14,10 @@ class ExampleActivity extends Activity {
        }
 }
 ```
-## NON-ACTIVITY BINDING
-1.  Fragment
- Similar with activity binding, but we use  ButterKnife.bind(this, view) in onCreateView() instead of ButterKnife.bind(this);
-2. View holder
+## Non-Activity Binding
+1.  **Fragment**
+ Similar with activity binding, but we use  _**ButterKnife.bind(this, view)**_ in onCreateView() instead of **_ButterKnife.bind(this)_** ;
+2. **View holder**
 Another use is simplifying the view holder pattern inside of a list adapter.
 ```java
 static class ViewHolder {
@@ -28,18 +28,18 @@ static class ViewHolder {
     }
   }
 ```
-## VIEW LISTS
+## View List
 Group multiple views into a List or array.
-Use @BindViews replace for @BindView as below
+Use **_@BindViews_** replace for **_@BindView_** as below
 ```java
 @BindViews({ R.id.first_name, R.id.middle_name, R.id.last_name })
 List<EditText> nameViews;
 ```
-The apply method allows you to act on all the views in a list at once.
-## LISTENER BINDING
-Use @OnClick to set onClick instead of setOnclickListener()
-## BINDING RESET
- When binding a fragment in onCreateView, Butter Knife returns an Unbinder in onDestroyView.
+The _**apply**_ method allows you to act on all the views in a list at once.
+## Listener Binding
+Use _**@OnClick**_ to set onClick instead of _**setOnclickListener()**_
+## Binding Reset
+ When binding a fragment in _**onCreateView()**_ , Butter Knife returns an _**Unbinder**_ in _**onDestroyView**_ .
 ```java
  private Unbinder unbinder;
 //...
@@ -48,10 +48,10 @@ Use @OnClick to set onClick instead of setOnclickListener()
     unbinder.unbind();
   }
 ```
-## MULTI-METHOD LISTENERS
-Use @OnItemSelected() to set on select that item
+## Mutil-method Listener
+Use **@OnItemSelected()** to set on select that item
 ## Note
-Can include findById method, but we have to find views on a View, Activity, or Dialog like this.
+Can include _**findById**_ method, but we have to find views on a View, Activity, or Dialog like this.
 ```java
 View view = LayoutInflater.from(context).inflate(R.layout.thing, null);
 TextView firstName = ButterKnife.findById(view, R.id.first_name);
