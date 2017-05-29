@@ -34,8 +34,28 @@ Use @BindViews replace for @BindView as below
 ```java
 @BindViews({ R.id.first_name, R.id.middle_name, R.id.last_name })
 List<EditText> nameViews;
-``
-
+```
+The apply method allows you to act on all the views in a list at once.
+## LISTENER BINDING
+Use @OnClick to set onClick instead of setOnclickListener()
+## BINDING RESET
+ When binding a fragment in onCreateView, Butter Knife returns an Unbinder in onDestroyView.
+```java
+ private Unbinder unbinder;
+//...
+@Override public void onDestroyView() {
+    super.onDestroyView();
+    unbinder.unbind();
+  }
+```
+## MULTI-METHOD LISTENERS
+Use @OnItemSelected() to set on select that item
+## Note
+Can include findById method, but we have to find views on a View, Activity, or Dialog like this.
+```java
+View view = LayoutInflater.from(context).inflate(R.layout.thing, null);
+TextView firstName = ButterKnife.findById(view, R.id.first_name);
+```
 
 
 * http://jakewharton.github.io/butterknife/
