@@ -144,38 +144,3 @@ In the activity (or fragment), we define and set for adapter
         recyclerView.setLayoutManager(layoutManager);
         recyclerView.setAdapter(adapter);
 ```
-### To set onClick on each item, we define a RecyclerOnItemClickListener interface 
-```java
-public interface RecyclerOnItemClickListener {
-    /**
-     * Called when an item is clicked.
-     *
-     * @param childView View of the item that was clicked.
-     * @param position  Position of the item that was clicked.
-     */
-    void onItemClick(View childView, int position);
-}
-```
- In the AdapterRecyclerView, getting item click.
-```java
-  holder.itemView.setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                //...
-                    if (mItemClickListener != null){
-                        mItemClickListener.onItemClick(v, position);
-                    }
-                }
-            });
-}
-```
-In the activity (or fragment), we implement itemClick
-```java
-  adapter.SetOnItemClickListener(new RecyclerOnItemClickListener() {
-            @Override
-            public void onItemClick(View childView, int position) {
-                TimeParking timeParking = timeParkingList.get(position);
-               //... Do anything base on position you click
-            }
-        });
-```
