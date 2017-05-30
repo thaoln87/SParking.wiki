@@ -13,3 +13,9 @@
    * Select parking time list -> calculate the price
       * Parking time: 1h -> Price: 15000
       * Parking time: 5h -> Price: 75000
+
+* Navigation tests:
+
+* Parking Details tests:
+
+* Main activity tests:
