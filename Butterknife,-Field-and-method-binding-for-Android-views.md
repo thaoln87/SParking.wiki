@@ -1,5 +1,11 @@
 # Overview
 Butterknife is a light weight library to inject views into Android components. It uses annotation processing.
+## Prerequisite
+Add support library:
+```java
+    compile 'com.jakewharton:butterknife:8.5.1'
+    annotationProcessor 'com.jakewharton:butterknife-compiler:8.5.1'
+```
 ## Activity Binding
 - Use **_@BindView_** to find a view ID and **_ButterKnife.bind(this)_** to inject into Activity
 ```java
