@@ -78,6 +78,14 @@ Finally, create `HandlerThread` and start it on the main thread
 HandlerThread thread = new PhotoDownloadHandlerThread();
 thread.start();
 ```
+And stop this thread when we our activity stop:
+```
+@Override
+protected void onStop() {
+    super.onStop();
+    thread.quit();
+}
+```
 ## References:
 [Communicating with the UI Thread - Official Android Training](https://developer.android.com/training/multiple-threads/communicate-ui.html)
 
