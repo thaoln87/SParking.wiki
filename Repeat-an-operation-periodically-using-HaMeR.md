@@ -78,7 +78,7 @@ Finally, create `HandlerThread` and start it on the main thread
 HandlerThread thread = new PhotoDownloadHandlerThread();
 thread.start();
 ```
-And stop this thread when we our activity stop:
+And stop this thread when our activity stop:
 ```
 @Override
 protected void onStop() {
