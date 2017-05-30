@@ -79,7 +79,7 @@ HandlerThread thread = new PhotoDownloadHandlerThread();
 thread.start();
 ```
 And stop this thread when our activity stop:
-```
+```java
 @Override
 protected void onStop() {
     super.onStop();
