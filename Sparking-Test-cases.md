@@ -1,6 +1,6 @@
 * Navigation tests:
    * Splashscreen - Login - MainActivity
-      * User did not login before -> Go to login screen
+      * User did not login before -> Go to login screen **(v)**
       * User logged -> Go to main activity directly
    * MainActivity - Parking details
       * Click on a parking marker -> go to parking details
