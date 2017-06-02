@@ -1,4 +1,4 @@
-# What to test
+# What to test - UI Test
 * Business logic
    * Navigation
    * Functionality (integrate with Mockito)
@@ -10,13 +10,13 @@
 ##### Ensure that your intent starts the correct thing.
 * Target
    * Ex: If user logged in, the main screen is navigated, otherwise, the login screen
-* Passing data
+* Passed data
    * Ex: If user clicks parking marker, parking field data is passed to parking details fragment.
 ##### Ensure that the proper resources are used for view elements.
    * Ex: If parking details fragment is launched with null parking field data, the text views show default data that get from **resources** (string, drawable,..).
 #### Functionality
-* By creating abstract or base object or interfaces, we can **mock** and **test behaviors**.
 * We want to ensure that a certain action was performed but not an actually run.
+* By creating abstract or base object or interfaces, we can **mock** and **test behaviors**.
 
 For example, when user clicks login button that make an API call, we should check **Login function** that invokes the API **has been called**, but **avoid** making the actual call.
 ### Basic view validation
